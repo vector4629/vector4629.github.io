@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iphone女孩_用手机记录生活的女孩_iphone女孩影像志</title>
+<meta name="description" content="iPhone女孩影像志，记录用iPhone拍摄城市、街景与日常的女生创作者。精选手机摄影作品、拍摄技巧与创作者故事，呈现轻盈真实的手机影像生活。">
+<meta name="keywords" content="iphone女孩,手机摄影,手机影像,女生摄影,街拍,日常记录">
+<meta name="author" content="iPhone女孩影像志">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="iPhone女孩_用手机记录生活的女孩_iphone女孩影像志">
+<meta property="og:description" content="iPhone女孩影像志，专注手机影像的女生创作者社区，分享街拍、生活记录与拍摄心得。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.iphonegirl.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "iPhone女孩影像志",
+  "alternateName": "iphone女孩",
+  "url": "https://www.iphonegirl.example/",
+  "description": "专注手机影像的女生创作者社区，分享街拍、生活记录与拍摄心得。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "iPhone女孩影像志",
+    "foundingDate": "2021"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --accent:#e0724f;
+    --accent-soft:#f6e3d9;
+    --ink:#182231;
+    --ink-2:#3c4a5c;
+    --muted:#6a7788;
+    --line:#dfe5ec;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,58,95,.09);
+    --shadow-hover:0 18px 44px rgba(31,58,95,.18);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;transition:color .2s ease;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em;letter-spacing:.5px;}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+  h3{font-size:clamp(1.1rem,1.9vw,1.35rem);}
+  p{margin:0 0 1em;}
+  section{scroll-margin-top:86px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+  .skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:200;}
+  .skip-link:focus{left:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(150%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+  .logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.8rem;font-weight:700;flex:0 0 auto;}
+  .logo:hover{color:var(--brand);}
+  nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:inline-block;padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+  nav.main a.active{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:9px 13px;font-size:.95rem;cursor:pointer;font-weight:600;
+  }
+  .nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#16283f 0%,#1f3a5f 46%,#2f6f8f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(700px 320px at 82% 18%,rgba(224,114,79,.34),transparent 62%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px;}
+  .hero h1{color:#fff;}
+  .hero p.lead{color:#d8e4ee;font-size:clamp(1rem,1.5vw,1.12rem);max-width:36em;}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+    color:#f6c9b6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;margin-bottom:18px;
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;}
+  .btn{
+    display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:focus-visible{outline:3px solid #f6c9b6;outline-offset:3px;}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(224,114,79,.35);}
+  .btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 28px rgba(224,114,79,.5);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+  .hero-figure{position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+  .hero-figure:hover img{transform:scale(1.04);}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;font-size:.85rem;color:#fff;
+    background:linear-gradient(transparent,rgba(12,22,36,.85));
+  }
+  .hero-stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap;}
+  .hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+  .hero-stats span{font-size:.82rem;color:#b9cbdb;letter-spacing:.5px;}
+
+  /* generic section */
+  .sec{padding:70px 0;}
+  .sec.alt{background:#fff;}
+  .sec-head{max-width:760px;margin-bottom:38px;}
+  .sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;display:block;margin-bottom:8px;}
+  .sec-head p{color:var(--muted);margin:0;}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  .about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .about-grid img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .facts{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .facts li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 15px;}
+  .facts b{display:block;color:var(--brand);font-size:1.05rem;}
+  .facts span{font-size:.84rem;color:var(--muted);}
+
+  /* filter + cards */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;align-items:center;}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+    padding:8px 18px;font-size:.9rem;cursor:pointer;font-weight:500;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .card figure{margin:0;overflow:hidden;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover img{transform:scale(1.06);}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .tag{font-size:.74rem;letter-spacing:1px;color:var(--brand-2);font-weight:700;text-transform:uppercase;}
+  .card-body p{color:var(--ink-2);font-size:.92rem;margin:0;}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px dashed var(--line);}
+  .like-btn{
+    background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.86rem;
+    color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .18s ease;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600;}
+  .card-body h3{font-size:1.02rem;margin:0;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;}
+
+  /* tips */
+  .tips-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+  .tip{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+    border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);
+  }
+  .tip:nth-child(even){border-left-color:var(--accent);}
+  .tip h3{margin-bottom:.4em;font-size:1.05rem;}
+  .tip p{color:var(--ink-2);font-size:.93rem;margin:0;}
+
+  /* story / timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 30px 30px;}
+  .timeline li::before{
+    content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .timeline .yr{font-weight:700;color:var(--brand);font-size:.9rem;letter-spacing:1px;}
+  .timeline h3{margin:.2em 0 .35em;font-size:1.02rem;}
+  .timeline p{color:var(--ink-2);font-size:.92rem;margin:0;}
+
+  /* faq */
+  .faq{max-width:820px;margin:0 auto;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:17px 20px;font-size:1rem;font-weight:600;
+    color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;
+    font-family:inherit;
+  }
+  .faq-q:hover{background:var(--bg);}
+  .faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+  .faq-q .ic{transition:transform .25s ease;color:var(--accent);font-size:1.2rem;flex:0 0 auto;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 20px 18px;margin:0;color:var(--ink-2);font-size:.93rem;}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+    color:#fff;border-radius:var(--radius);padding:48px 40px;text-align:center;box-shadow:var(--shadow);
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#d8e4ee;max-width:640px;margin:0 auto 26px;}
+  .cta .btn-ghost{border-color:rgba(255,255,255,.55);}
+
+  footer.site{background:#101c2b;color:#9fb1c3;padding:56px 0 26px;font-size:.9rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:34px;}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:1px;}
+  footer.site a{color:#9fb1c3;}
+  footer.site a:hover{color:#f6c9b6;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;}
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:12px;}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7e91a5;}
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+    background:var(--brand);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+    box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:86px;width:46px;height:46px;border-radius:50%;border:0;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+    align-items:center;justify-content:center;box-shadow:var(--shadow-hover);z-index:150;transition:background .2s ease,transform .2s ease;
+  }
+  #toTop:hover{background:var(--accent);transform:translateY(-3px);}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,28,43,.55);display:none;align-items:center;justify-content:center;
+    padding:20px;z-index:400;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+  .modal h3{margin-bottom:.5em;}
+  .modal p{color:var(--ink-2);font-size:.92rem;}
+  .modal .modal-close{
+    margin-top:18px;width:100%;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:11px;cursor:pointer;font-size:.95rem;font-family:inherit;
+  }
+  .modal .modal-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:52px;padding-bottom:52px;}
+    .hero-figure img{aspect-ratio:16/9;}
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .about-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px;}
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:68px;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(31,58,95,.12);padding:10px 14px 16px;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:2px;}
+    nav.main a{display:block;padding:11px 14px;}
+    .sec{padding:52px 0;}
+    .cards{grid-template-columns:1fr;}
+    .tips-grid{grid-template-columns:1fr;}
+    .facts{grid-template-columns:1fr;}
+    .cta{padding:38px 22px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:20px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot">iG</span>iPhone女孩</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#gallery">影像作品</a></li>
+        <li><a href="#tips">拍摄手记</a></li>
+        <li><a href="#story">成长故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="kicker">手机影像 · 女生视角</span>
+        <h1>用一部 iPhone，拍下属于女孩的城市与日常</h1>
+        <p class="lead">iPhone女孩影像志是一个专注手机影像的女生创作者社区。我们不追求沉重的器材，只相信随身的那部手机足以记录黄昏、街角、朋友的笑脸，以及每一次不期而遇的心动瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览影像作品</a>
+          <a class="btn btn-ghost" href="#tips">阅读拍摄手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>260+</b><span>精选影像作品</span></div>
+          <div><b>48位</b><span>常驻创作者</span></div>
+          <div><b>6年</b><span>持续记录时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="iPhone女孩在傍晚街头用手机拍摄城市光影" loading="eager" width="900" height="675">
+        <figcaption>傍晚六点，城市刚刚亮灯，一位 iPhone女孩举起手机记录街角的暖光。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">关于 iPhone女孩</span>
+        <h2>一群相信“随手拍也值得被看见”的女孩</h2>
+        <p>从最初一个人的相册，到今天四十八位创作者共同书写的影像日志，iPhone女孩始终把镜头对准真实生活。</p>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>iPhone女孩起步于一个很简单的念头：手机已经足够好，为什么不能把自己的日常拍得更认真一点。于是有了第一批在城市里散步的女孩，她们用 iPhone 拍下公交站的光斑、便利店门口的雨、天台上的晚霞，以及朋友递过来的一杯热饮。</p>
+          <p>六年过去，这个社区慢慢长大。我们整理拍摄笔记，分享曝光与构图心得，也组织线下散步拍摄。我们不鼓励互相比较器材参数，更在意镜头背后那个人此刻的心情。对 iPhone女孩来说，一张好照片未必宏大，但一定要有自己的呼吸感。</p>
+          <ul class="facts">
+            <li><b>2019 年</b><span>第一组街拍影像公开</span></li>
+            <li><b>48 位</b><span>常驻女性创作者</span></li>
+            <li><b>260+ 组</b><span>累计影像作品</span></li>
+            <li><b>12 座</b><span>已走访记录的城市</span></li>
+          </ul>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="女孩站在高处用iPhone记录远处的城市天际线" loading="lazy" width="800" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">影像作品</span>
+        <h2>iPhone女孩的镜头合集</h2>
+        <p>按主题筛选，看看不同女孩如何用同一部手机拍出完全不同的世界。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品主题筛选">
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="street" aria-pressed="false">城市街拍</button>
+        <button class="chip" data-filter="daily" aria-pressed="false">日常记录</button>
+        <button class="chip" data-filter="light" aria-pressed="false">光影实验</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">轻装旅行</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card reveal" data-cat="street">
+          <figure><img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩在老城区街道拍摄斑驳墙面与行人" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">城市街拍</span>
+            <h3>老城区的下午四点</h3>
+            <p>逆光下的旧墙像一张被时间揉皱的纸。用手机广角贴近墙面，让行人从画面边缘走进来，光就活了。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128" aria-pressed="false">♡ 128</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩在窗边记录咖啡与晨光的日常画面" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">日常记录</span>
+            <h3>一杯咖啡的时间</h3>
+            <p>把手机斜放在桌沿，利用窗边的侧光。日常记录不需要摆拍，只要等那缕光刚好落在杯口。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="94" aria-pressed="false">♡ 94</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩拍摄的黄昏逆光与人物剪影作品" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">光影实验</span>
+            <h3>把朋友拍成剪影</h3>
+            <p>黄昏时分对着亮处测光，人物自然压成暗色轮廓。手机降低曝光一点，天空的层次会更完整。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="203" aria-pressed="false">♡ 203</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="travel">
+          <figure><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩旅行途中用手机拍摄山谷与湖泊风景" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">轻装旅行</span>
+            <h3>只带手机去山里</h3>
+            <p>轻装旅行的意义是不被器材拖慢脚步。手机的超广角足够装下一整个山谷，记得留出前景。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="167" aria-pressed="false">♡ 167</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="street">
+          <figure><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩拍摄夜晚城市街道与灯光倒影" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">城市街拍</span>
+            <h3>雨夜的霓虹倒影</h3>
+            <p>雨后的路面像一块天然反光板。蹲低一点，让手机贴近水面，霓虹会被拉成一条温柔的长河。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="142" aria-pressed="false">♡ 142</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="daily">
+          <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩为朋友拍摄的室内人像照片" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">日常记录</span>
+            <h3>朋友家的午后</h3>
+            <p>室内人像尽量靠近窗户，把光源放在侧前方。手机的人像模式不必开到最强，保留一点环境更自然。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="115" aria-pressed="false">♡ 115</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩在清晨记录雾气与树木的光线层次" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">光影实验</span>
+            <h3>清晨的薄雾层次</h3>
+            <p>雾天会让画面自动分层。用手机长焦压缩远近，让树与树之间多出几层柔和的灰度。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="88" aria-pressed="false">♡ 88</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="travel">
+          <figure><img src="https://images.unsplash.com/photo-1502791451862-7bd8c1df43a7?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩在海边用手机记录海浪与日落" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">轻装旅行</span>
+            <h3>海边的最后一班车</h3>
+            <p>旅行里的等待也值得记录。把地平线放在画面三分之一处，让车灯和落日一起成为记忆的句点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="156" aria-pressed="false">♡ 156</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="street">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="iPhone女孩从地铁口拍下的通勤人流与建筑线条" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">城市街拍</span>
+            <h3>地铁口的十分钟</h3>
+            <p>站在原地等，不追着人跑。用手机的连拍记录通勤人流，建筑线条会帮你把画面稳住。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="132" aria-pressed="false">♡ 132</button>
+              <a href="#tips">拍摄手记</a>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>该主题下暂时没有作品，换个分类看看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="tips">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">拍摄手记</span>
+        <h2>iPhone女孩的四个随身技巧</h2>
+        <p>不依赖复杂器材，只要一部手机和一点耐心，就能把日常拍得更有质感。</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip reveal">
+          <h3>一、先找光，再找构图</h3>
+          <p>iPhone女孩最常犯的错是急着按快门。先在原地转一圈，看看光从哪里来。侧光能给人脸一层柔和的立体感，逆光则适合做剪影。确定光源之后，构图会变得很简单。</p>
+        </div>
+        <div class="tip reveal">
+          <h3>二、让手机稳定两秒</h3>
+          <p>夜景是手机影像的分水岭。拍照时把肘部抵在栏杆或墙上，按下快门后别急着放下手机。两秒的耐心，往往决定了一张夜景是噪点还是星光。</p>
+        </div>
+        <div class="tip reveal">
+          <h3>三、留白比塞满更有力量</h3>
+          <p>画面里东西越多，注意力越分散。试着在主体周围留出一大片空白，天空、墙面、马路都可以。留白会让 iPhone女孩的照片带上一点呼吸感，也更耐看。</p>
+        </div>
+        <div class="tip reveal">
+          <h3>四、用连拍抓住真实表情</h3>
+          <p>人像最难的是表情。与其让朋友“笑一个”，不如一边聊天一边连拍，再回去慢慢挑。那些没准备好的瞬间，往往最像她自己，也最值得放进相册。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="story">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">成长故事</span>
+        <h2>六年里，iPhone女孩走过的几段路</h2>
+        <p>从一个人的相册到一个社区的共同记忆，时间让影像有了重量。</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="yr">2019</span>
+          <h3>第一组街拍公开</h3>
+          <p>最初只是把散步时拍的照片发到网上，意外收到很多留言。有人说第一次发现，手机也能拍出这样的颜色。</p>
+        </li>
+        <li class="reveal">
+          <span class="yr">2021</span>
+          <h3>周末散步拍摄小组</h3>
+          <p>几位女孩约在同一条老街集合，各自用手机拍同一段路。回家后把照片摊在一起，才发现彼此看到的世界完全不同。</p>
+        </li>
+        <li class="reveal">
+          <span class="yr">2023</span>
+          <h3>十二城影像记录计划</h3>
+          <p>开始有意识地走访不同城市，用手机记录当地的清晨市场、傍晚江边与深夜便利店，累计整理出上百组作品。</p>
+        </li>
+        <li class="reveal">
+          <span class="yr">2026</span>
+          <h3>影像志正式上线</h3>
+          <p>把散落在各处的拍摄笔记和作品集中起来，形成今天的 iPhone女孩影像志，并继续开放给新的创作者加入。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于 iPhone女孩，你可能想知道</h2>
+        <p>关于参与方式、器材要求与内容方向，这里是最常见的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">必须用 iPhone 才能加入吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不必。iPhone女孩关注的是手机影像本身，其他品牌的手机同样欢迎。我们更在意你观察生活的方式，而不是设备型号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有摄影基础也可以投稿吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。社区里有不少创作者最初只会用自动模式，投稿之后通过拍摄手记慢慢进步。我们更看重真实与持续记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品主题有什么限制？<span class="ic">+</span></button>
+          <div class="faq-a"><p>以城市街拍、日常记录、光影实验和轻装旅行为主。只要画面真实、不侵犯他人隐私，我们都愿意看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿之后多久会收到回复？<span class="ic">+</span></button>
+          <div class="faq-a"><p>通常在七个工作日内。若作品入选，我们会联系你补充作品说明与拍摄背后的故事。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="join">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>把你的镜头借给 iPhone女孩</h2>
+        <p>如果你也习惯把手机放在口袋里，随时准备记录街角的一束光，欢迎把你的作品发给我们。下一次影像志里，也许就有你的名字。</p>
+        <button class="btn btn-ghost" id="joinBtn">查看投稿方式</button>
+        <button class="btn btn-primary" id="shareBtn" style="margin-left:10px;">分享本页</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#2f6f8f,#e0724f);display:inline-block;"></span>iPhone女孩影像志</div>
+        <p style="margin:0;max-width:30em;">一个专注手机影像的女生创作者社区，用随身设备记录城市、日常与那些稍纵即逝的光。iPhone女孩相信，值得被看见的从来不是器材，而是你此刻的目光。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#gallery">影像作品</a></li>
+          <li><a href="#tips">拍摄手记</a></li>
+          <li><a href="#story">成长故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#top">iPhone女孩</a></li>
+          <li><a href="#gallery">手机摄影作品</a></li>
+          <li><a href="#tips">女生街拍技巧</a></li>
+          <li><a href="#story">手机影像记录</a></li>
+          <li><a href="#join">创作者投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 iPhone女孩影像志 · 保留所有权利</span>
+      <span>内容为社区创作者影像日志，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">投稿方式</h3>
+    <p>请将 3 至 6 张用手机拍摄的原图，附上一段拍摄背景说明（时间、地点、当时的心情），发送至影像志编辑邮箱。邮件标题请注明「iPhone女孩投稿」。</p>
+    <p style="color:#6a7788;font-size:.86rem;">编辑邮箱：hello@iphonegirl.example</p>
+    <button class="modal-close" data-close>知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢喜欢这张影像' : '已取消点赞');
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.hidden = shown > 0;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('joinModal');
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    var c = modal.querySelector('.modal-close');
+    c.focus();
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')){
+      modal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('当前浏览器不支持复制，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.style.display = window.scrollY > 480 ? 'flex' : 'none';
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动淡入 */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
